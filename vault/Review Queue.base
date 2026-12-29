@@ -1,0 +1,25 @@
+filters:
+  and:
+    - file.ext == "md"
+views:
+  - type: table
+    name: "Waiting for review"
+    filters:
+      and:
+        - status == "draft"
+        - file.inFolder("00_INBOX")
+    order:
+      - file.name
+      - project
+      - confidence
+      - kind
+  - type: table
+    name: "Approved"
+    filters:
+      and:
+        - status == "approved"
+    order:
+      - file.name
+      - project
+      - confidence
+      - tags
