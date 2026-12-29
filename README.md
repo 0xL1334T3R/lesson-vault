@@ -49,6 +49,13 @@ when it applies. A draft with an empty part cannot be approved. See two samples 
 
 You can also open the folder in Obsidian. `Review Queue.base` lists what is waiting.
 
+## Where it comes from
+
+We built this workflow while making Roblox games, where the same kinds of problem kept coming back:
+player data, purchases, interfaces on phones, and Studio behaving differently from a live server.
+Nothing in the kit depends on Roblox, so it works for any project. It ships without our own lessons,
+because yours are the ones worth keeping.
+
 ## What it does to your computer
 
 - It creates one folder, where you choose.
