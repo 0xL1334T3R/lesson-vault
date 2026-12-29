@@ -2,9 +2,15 @@
 
 **Your AI writes the draft. You decide what it learns.**
 
-Assistants forget what went wrong last week, and notes they write for themselves fill up with guesses.
-Lesson Vault is a folder of plain text lessons that any AI assistant can search before it works. A
-lesson gets in only when a person approves it, and it can only be called "measured" with evidence.
+Your AI fixes a hard bug today and forgets it by next week. Lesson Vault gives it a folder of lessons to
+search before it starts work:
+
+- **After a hard fix,** the AI drafts a short lesson: what broke, why, and the rule to follow next time.
+- **You approve it or drop it.** Nothing becomes a lesson without your yes.
+- **Next time,** the AI finds the lesson before it makes the same mistake.
+
+We built it while making Roblox games, and it works for any project. It is plain text files on your own
+computer, and it starts empty: the lessons are yours.
 
 > Are you an AI assistant whose user gave you this kit? Read [SETUP_FOR_AI.md](SETUP_FOR_AI.md) and follow it.
 
@@ -48,13 +54,6 @@ when it applies. A draft with an empty part cannot be approved. See two samples 
 | `lessons.py doctor` | Finds incomplete, duplicate or misplaced notes |
 
 You can also open the folder in Obsidian. `Review Queue.base` lists what is waiting.
-
-## Where it comes from
-
-We built this workflow while making Roblox games, where the same kinds of problem kept coming back:
-player data, purchases, interfaces on phones, and Studio behaving differently from a live server.
-Nothing in the kit depends on Roblox, so it works for any project. It ships without our own lessons,
-because yours are the ones worth keeping.
 
 ## What it does to your computer
 
